@@ -10,6 +10,7 @@
   "license": "ISC",
   "dependencies": {
     "@taptrack/ndef": "^1.0.3",
+    "ethers": "^6.13.2",
     "express": "^4.19.2",
     "nfc-pcsc": "^0.8.1",
     "nfccard-tool": "^0.1.1",
